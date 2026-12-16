@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sadia Islam Mim | Software Engineer & Applied AI / ML Developer</title>
+  <meta name="description" content="Portfolio of Sadia Islam Mim: bilingual web applications and RAG systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="logo" href="#top">sadia<span>.mim</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <nav id="links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <p class="kicker">Software Engineer &amp; Applied AI / ML Developer</p>
+      <h1>Sadia Islam <em>Mim</em></h1>
+      <div class="hero-row">
+        <div>
+          <p class="lead">Building bilingual, human-centered web applications and Retrieval-Augmented Generation (RAG) systems that turn complex data into reliable user experiences.</p>
+          <div class="actions">
+            <a class="btn btn-solid" href="#projects">View Projects</a>
+            <a class="btn" href="assets/Sadia_Islam_Mim_CV.pdf" download>Download CV</a>
+            <a class="btn" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <figure class="photo">
+          <span>Your photo<br><small>assets/photo.jpg</small></span>
+          <img id="photo" src="assets/photo.jpg" alt="Portrait of Sadia Islam Mim">
+        </figure>
+      </div>
+    </section>
+
+    <section class="band dark" id="about">
+      <div class="wrap split">
+        <h2>About me</h2>
+        <div class="prose">
+          <p class="big">I’m a Computer Science &amp; Engineering student at American International University-Bangladesh (AIUB), and I enjoy building practical software from the ground up: clean web interfaces, structured databases and applied machine learning.</p>
+          <p>During my internship in the Clearing House Wing at the Dhaka Transport Coordination Authority (DTCA), I worked on public transit technology for Rapid Pass, Greater Dhaka’s unified smart-card ticketing system. I analyzed and sanitized 1,000 historical commuter inquiry records, engineered a hybrid RAG pipeline with Google Gemini and SQLite, and built a bilingual commuter portal with an Admin Support Desk.</p>
+          <p>Outside coding, I debate with the AIUB Oratory Club. It sharpened how I research quickly, structure arguments and explain technical ideas to engineers and non-technical stakeholders.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band wrap" id="experience">
+      <h2>Experience</h2>
+      <article class="job">
+        <header>
+          <p class="when">Sep 20 – Dec 20, 2026 · 12 weeks</p>
+          <h3>Machine Learning Engineer Intern</h3>
+          <p><strong>Dhaka Transport Coordination Authority (DTCA)</strong><br>Ministry of Road Transport and Bridges, Government of Bangladesh<br>Policy &amp; Planning / Transport Clearing House Wing (Rapid Pass), Tejgaon, Dhaka</p>
+        </header>
+        <div>
+          <p>Engineered an AI-powered bilingual commuter support ecosystem and performed public-transit data preprocessing and systems analysis for the Integrated Smart Ticketing System (Rapid Pass).</p>
+          <ul class="stops">
+            <li><h4>End-to-end bilingual RAG support</h4><p>A 24/7 English/Bangla commuter portal, floating chat widget with source citations and match scores, and an Admin Support Desk for human-agent escalation.</p></li>
+            <li><h4>Cleaned and sanitized commuter logs</h4><p>Repaired 1,000 broken MySQL-exported inquiry records, rejoined 171 multiline entries, stripped PII via regex and deduplicated with SHA-256 to curate a 164-document bilingual knowledge base across 10 categories.</p></li>
+            <li><h4>Hybrid retrieval and fallback</h4><p>Combined <code>gemini-embedding-001</code> embeddings with keyword scoring (60% cosine, 40% overlap) in SQLite, with local extractive fallback and human handoff.</p></li>
+            <li><h4>Transit operations and documentation</h4><p>Studied offline IC card clearing (AFC gates, TVMs, SAM readers, settlement), contributed to SRS documents, prepared a 7-country ticketing comparison and updated a 27-slide training presentation.</p></li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="band tint" id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="ai" aria-pressed="false">AI / ML</button>
+          <button type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" data-filter="desktop" aria-pressed="false">Desktop</button>
+        </div>
+
+        <div class="grid">
+          <article class="card featured" data-tags="ai web">
+            <p class="role">Featured · Lead Developer &amp; ML Intern (DTCA)</p>
+            <h3>Rapid Pass Bilingual Commuter Portal, Live RAG Chatbot &amp; Admin Desk</h3>
+            <p>A full-stack support platform helping Rapid Pass commuters outside helpline hours, with a real-time escalation desk and knowledge-base manager for Clearing House officers.</p>
+            <ul>
+              <li><b>Zero-build frontend:</b> about 97 KB of JS, instant English/Bangla toggle, light/dark sync, XSS-safe escaping and 4-second live polling.</li>
+              <li><b>Grounded RAG:</b> policy titles and hybrid match scores under answers; handles English, Bangla, Banglish and greetings.</li>
+              <li><b>Human-in-the-loop:</b> escalation tickets, knowledge-base CRUD, one-click re-indexing and Top-K search testing.</li>
+              <li><b>Quality:</b> Pint, PHPStan (0 errors), Pest (9 tests, 38 assertions).</li>
+            </ul>
+            <p class="tags">Laravel 13 · PHP · SQLite Vector Store · Gemini API (gemini-embedding-001, gemini-3.5-flash-lite) · HTML5 · CSS3 · JavaScript · React 19 · Inertia · TypeScript · Tailwind CSS v4</p>
+          </article>
+
+          <article class="card" data-tags="ai web">
+            <p class="role">AI Backend &amp; System Architect</p>
+            <h3>Rapid Pass Complaint Bot &amp; Hybrid AI-to-Human Architecture</h3>
+            <p>A minimal-token Bangla complaint-handling engine that separates Python AI inference from Laravel orchestration and live agent handoff.</p>
+            <ul>
+              <li>6-step offline pipeline: normalize, mask PII, cluster (bge-m3, PCA, HDBSCAN), index in Qdrant, train an MLP.</li>
+              <li>LangGraph state machine with zero-token greetings, confidence-gated replies, slot filling and human handoff.</li>
+              <li>Laravel orchestrator connected to a 35-table MySQL database.</li>
+            </ul>
+            <p class="tags">Python · FastAPI · LangGraph · BAAI/bge-m3 · scikit-learn · Qdrant · Laravel · MySQL</p>
+          </article>
+
+          <article class="card" data-tags="web">
+            <p class="role">Full-Stack Developer · Academic</p>
+            <h3>Event &amp; Vendor Management System</h3>
+            <p>A marketplace connecting customers with event service providers through unified booking and reviews.</p>
+            <ul>
+              <li>Authentication, role-based access, vendor listings, bookings, reviews and order tracking.</li>
+              <li>Admin dashboard for services, vendors and orders.</li>
+            </ul>
+            <p class="tags">PHP · HTML5 · CSS3 · JavaScript · SQL</p>
+          </article>
+
+          <article class="card" data-tags="desktop">
+            <p class="role">Desktop Application Developer · Academic</p>
+            <h3>Pharmacy Management System</h3>
+            <p>A desktop application for medicine inventory, dosage records and patient workflows.</p>
+            <ul>
+              <li>Sign-up and sign-in with form-based navigation.</li>
+              <li>Inventory and dosage tracking with a patient dashboard on MSSQL.</li>
+            </ul>
+            <p class="tags">C# · Windows Forms (.NET) · MSSQL</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band wrap" id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>Python, PHP, JavaScript (ES6+), TypeScript, C#, Java, C++, SQL</dd></div>
+        <div><dt>AI / ML &amp; Data</dt><dd>RAG, Hybrid Vector-Lexical Search, Text Embeddings (gemini-embedding-001, BAAI/bge-m3), LangGraph, FastAPI, Qdrant, scikit-learn (MLP, PCA, HDBSCAN), PII Sanitization &amp; Regex, Data Cleaning (CSV/Excel)</dd></div>
+        <div><dt>Web &amp; Frameworks</dt><dd>Laravel (12/13), React 19, Inertia.js, Tailwind CSS, HTML5, CSS3, REST APIs, Windows Forms (.NET)</dd></div>
+        <div><dt>Databases &amp; Tools</dt><dd>SQLite, MySQL, MSSQL, Git &amp; GitHub, VS Code, Visual Studio, Google Colab, Postman, Pint / Pest / PHPStan</dd></div>
+      </dl>
+    </section>
+
+    <section class="band dark" id="education">
+      <div class="wrap split">
+        <h2>Education &amp; beyond</h2>
+        <div class="prose">
+          <p class="when">2023 – Present</p>
+          <h3>B.Sc. in Computer Science and Engineering</h3>
+          <p>American International University-Bangladesh (AIUB), Dhaka. 127+ credits completed; Fall 2026–2027 internship term.</p>
+          <p>Web Technologies, Database Systems, Object-Oriented Programming, Software Engineering, Data Structures and Algorithms, Artificial Intelligence, Computer Networks.</p>
+          <h3>Debater, AIUB Oratory Club</h3>
+          <p>Competitive debating: rapid research, critical thinking, persuasive speaking and team counter-argument strategy under time limits.</p>
+          <p><strong>Certification:</strong> Oratory Odyssey 1.0 (Debate)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band wrap split" id="contact">
+      <div>
+        <h2>Let’s talk</h2>
+        <ul class="contact">
+          <li><a href="mailto:sadiamim392@gmail.com">sadiamim392@gmail.com</a></li>
+          <li><a href="https://github.com/sadia-mim392" target="_blank" rel="noopener">github.com/sadia-mim392</a></li>
+          <!-- Add your LinkedIn: <li><a href="YOUR_URL">LinkedIn</a></li> -->
+          <li>Dhaka, Bangladesh</li>
+          <li>Bangla (Native), English (Fluent)</li>
+        </ul>
+      </div>
+      <form id="contact-form" action="https://formsubmit.co/sadiamim392@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New portfolio message">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Name <input name="name" autocomplete="name" required></label>
+        <label>Your email <input name="email" type="email" autocomplete="email" required></label>
+        <label>Message <textarea name="message" rows="6" required></textarea></label>
+        <button class="btn btn-solid" type="submit">Send message</button>
+        <p class="note" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© <span id="year">2026</span> Sadia Islam Mim</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
