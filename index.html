@@ -50,9 +50,8 @@
       <div class="wrap split">
         <h2>About me</h2>
         <div class="prose">
-          <p class="big">I’m a Computer Science &amp; Engineering student at American International University-Bangladesh (AIUB), and I enjoy building practical software from the ground up: clean web interfaces, structured databases and applied machine learning.</p>
-          <p>During my internship in the Clearing House Wing at the Dhaka Transport Coordination Authority (DTCA), I worked on public transit technology for Rapid Pass, Greater Dhaka’s unified smart-card ticketing system. I analyzed and sanitized 1,000 historical commuter inquiry records, engineered a hybrid RAG pipeline with Google Gemini and SQLite, and built a bilingual commuter portal with an Admin Support Desk.</p>
-          <p>Outside coding, I debate with the AIUB Oratory Club. It sharpened how I research quickly, structure arguments and explain technical ideas to engineers and non-technical stakeholders.</p>
+          <p class="big">Computer Science &amp; Engineering student at AIUB, building practical web applications and applied AI systems.</p>
+          <p>Recently built a bilingual commuter support platform for Rapid Pass at DTCA. Also a debater with the AIUB Oratory Club.</p>
         </div>
       </div>
     </section>
@@ -61,17 +60,15 @@
       <h2>Experience</h2>
       <article class="job">
         <header>
-          <p class="when">Sep 20 – Dec 20, 2026 · 12 weeks</p>
+          <p class="when">Sep – Dec 2026</p>
           <h3>Machine Learning Engineer Intern</h3>
-          <p><strong>Dhaka Transport Coordination Authority (DTCA)</strong><br>Ministry of Road Transport and Bridges, Government of Bangladesh<br>Policy &amp; Planning / Transport Clearing House Wing (Rapid Pass), Tejgaon, Dhaka</p>
+          <p><strong>Dhaka Transport Coordination Authority (DTCA)</strong></p>
         </header>
         <div>
-          <p>Engineered an AI-powered bilingual commuter support ecosystem and performed public-transit data preprocessing and systems analysis for the Integrated Smart Ticketing System (Rapid Pass).</p>
           <ul class="stops">
-            <li><h4>End-to-end bilingual RAG support</h4><p>A 24/7 English/Bangla commuter portal, floating chat widget with source citations and match scores, and an Admin Support Desk for human-agent escalation.</p></li>
-            <li><h4>Cleaned and sanitized commuter logs</h4><p>Repaired 1,000 broken MySQL-exported inquiry records, rejoined 171 multiline entries, stripped PII via regex and deduplicated with SHA-256 to curate a 164-document bilingual knowledge base across 10 categories.</p></li>
-            <li><h4>Hybrid retrieval and fallback</h4><p>Combined <code>gemini-embedding-001</code> embeddings with keyword scoring (60% cosine, 40% overlap) in SQLite, with local extractive fallback and human handoff.</p></li>
-            <li><h4>Transit operations and documentation</h4><p>Studied offline IC card clearing (AFC gates, TVMs, SAM readers, settlement), contributed to SRS documents, prepared a 7-country ticketing comparison and updated a 27-slide training presentation.</p></li>
+            <li><p>Built a bilingual RAG support portal with human-agent escalation.</p></li>
+            <li><p>Cleaned 1,000 commuter inquiry records into a 164-document knowledge base.</p></li>
+            <li><p>Documented transit ticketing workflows and system requirements.</p></li>
           </ul>
         </div>
       </article>
@@ -89,50 +86,31 @@
 
         <div class="grid">
           <article class="card featured" data-tags="ai web">
-            <p class="role">Featured · Lead Developer &amp; ML Intern (DTCA)</p>
-            <h3>Rapid Pass Bilingual Commuter Portal, Live RAG Chatbot &amp; Admin Desk</h3>
-            <p>A full-stack support platform helping Rapid Pass commuters outside helpline hours, with a real-time escalation desk and knowledge-base manager for Clearing House officers.</p>
-            <ul>
-              <li><b>Zero-build frontend:</b> about 97 KB of JS, instant English/Bangla toggle, light/dark sync, XSS-safe escaping and 4-second live polling.</li>
-              <li><b>Grounded RAG:</b> policy titles and hybrid match scores under answers; handles English, Bangla, Banglish and greetings.</li>
-              <li><b>Human-in-the-loop:</b> escalation tickets, knowledge-base CRUD, one-click re-indexing and Top-K search testing.</li>
-              <li><b>Quality:</b> Pint, PHPStan (0 errors), Pest (9 tests, 38 assertions).</li>
-            </ul>
-            <p class="tags">Laravel 13 · PHP · SQLite Vector Store · Gemini API (gemini-embedding-001, gemini-3.5-flash-lite) · HTML5 · CSS3 · JavaScript · React 19 · Inertia · TypeScript · Tailwind CSS v4</p>
+            <p class="role">Featured</p>
+            <h3>Rapid Pass Commuter Portal &amp; RAG Chatbot</h3>
+            <p>Bilingual support platform with cited AI answers and a live agent desk.</p>
+            <p class="tags">Laravel · React · SQLite · Gemini API</p>
           </article>
 
           <article class="card" data-tags="ai web">
-            <p class="role">AI Backend &amp; System Architect</p>
-            <h3>Rapid Pass Complaint Bot &amp; Hybrid AI-to-Human Architecture</h3>
-            <p>A minimal-token Bangla complaint-handling engine that separates Python AI inference from Laravel orchestration and live agent handoff.</p>
-            <ul>
-              <li>6-step offline pipeline: normalize, mask PII, cluster (bge-m3, PCA, HDBSCAN), index in Qdrant, train an MLP.</li>
-              <li>LangGraph state machine with zero-token greetings, confidence-gated replies, slot filling and human handoff.</li>
-              <li>Laravel orchestrator connected to a 35-table MySQL database.</li>
-            </ul>
-            <p class="tags">Python · FastAPI · LangGraph · BAAI/bge-m3 · scikit-learn · Qdrant · Laravel · MySQL</p>
+            <p class="role">AI Backend</p>
+            <h3>Rapid Pass Complaint Bot</h3>
+            <p>Bangla complaint handling with AI replies and human handoff.</p>
+            <p class="tags">Python · FastAPI · LangGraph · Qdrant</p>
           </article>
 
           <article class="card" data-tags="web">
-            <p class="role">Full-Stack Developer · Academic</p>
-            <h3>Event &amp; Vendor Management System</h3>
-            <p>A marketplace connecting customers with event service providers through unified booking and reviews.</p>
-            <ul>
-              <li>Authentication, role-based access, vendor listings, bookings, reviews and order tracking.</li>
-              <li>Admin dashboard for services, vendors and orders.</li>
-            </ul>
-            <p class="tags">PHP · HTML5 · CSS3 · JavaScript · SQL</p>
+            <p class="role">Academic</p>
+            <h3>Event &amp; Vendor Management</h3>
+            <p>Booking and review platform for event services.</p>
+            <p class="tags">PHP · JavaScript · SQL</p>
           </article>
 
           <article class="card" data-tags="desktop">
-            <p class="role">Desktop Application Developer · Academic</p>
+            <p class="role">Academic</p>
             <h3>Pharmacy Management System</h3>
-            <p>A desktop application for medicine inventory, dosage records and patient workflows.</p>
-            <ul>
-              <li>Sign-up and sign-in with form-based navigation.</li>
-              <li>Inventory and dosage tracking with a patient dashboard on MSSQL.</li>
-            </ul>
-            <p class="tags">C# · Windows Forms (.NET) · MSSQL</p>
+            <p>Desktop app for medicine inventory and patient records.</p>
+            <p class="tags">C# · .NET · MSSQL</p>
           </article>
         </div>
       </div>
